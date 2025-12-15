@@ -1,3 +1,4 @@
+'use client';
 import { Header } from '@/components/layout/header';
 import { PageLayout } from '@/components/layout/page-layout';
 import { FooterNav } from '@/components/layout/footer-nav';

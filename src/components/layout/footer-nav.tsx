@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import { Home, Search, Heart, User } from 'lucide-react';
+import { usePathname } from 'next/navigation';
+import { cn } from '@/lib/utils';
 
 const navItems = [
   { href: '/', icon: Home, label: 'خانه' },
@@ -9,15 +11,27 @@ const navItems = [
 ];
 
 export function FooterNav() {
+  const pathname = usePathname();
+
   return (
     <footer className="sticky bottom-0 z-10 border-t bg-background/80 backdrop-blur-sm">
       <div className="container mx-auto grid grid-cols-4 items-center justify-items-center px-2 h-16">
-        {navItems.map((item) => (
-          <Link key={item.href} href={item.href} className="flex flex-col items-center gap-1 text-muted-foreground hover:text-primary transition-colors text-center">
-            <item.icon className="h-6 w-6" />
-            <span className="text-xs font-medium">{item.label}</span>
-          </Link>
-        ))}
+        {navItems.map((item) => {
+          const isActive = pathname === item.href;
+          return (
+            <Link 
+              key={item.href} 
+              href={item.href} 
+              className={cn(
+                "flex flex-col items-center gap-1 text-muted-foreground hover:text-primary transition-colors text-center",
+                isActive && "text-primary"
+              )}
+            >
+              <item.icon className="h-6 w-6" />
+              <span className="text-xs font-medium">{item.label}</span>
+            </Link>
+          );
+        })}
       </div>
     </footer>
   );
