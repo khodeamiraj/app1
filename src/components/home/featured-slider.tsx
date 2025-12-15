@@ -9,10 +9,11 @@ import {
 import Autoplay from "embla-carousel-autoplay";
 import { CATEGORIES } from '@/lib/categories';
 import { Card, CardContent } from '../ui/card';
+import Image from 'next/image';
 
 export function FeaturedSlider() {
     const plugin = React.useRef(
-        Autoplay({ delay: 5000, stopOnInteraction: true })
+        Autoplay({ delay: 3000, stopOnInteraction: true })
     )
 
   return (
@@ -24,26 +25,27 @@ export function FeaturedSlider() {
       opts={{
         loop: true,
         direction: 'rtl',
-        align: 'start',
-        slidesPerView: 'auto',
       }}
     >
-      <CarouselContent className="-ml-2">
-        {CATEGORIES.map((category, index) => (
-          <CarouselItem key={index} className="pl-2 basis-1/4">
-             <Link
-              href={category.href}
-              className="group"
-              aria-label={`View ${category.name}`}
-            >
-              <Card className="transform overflow-hidden shadow-none transition-transform duration-300 ease-in-out group-hover:-translate-y-1 bg-card border-none">
-                <CardContent className="flex flex-col items-center justify-center p-3 text-center aspect-square">
-                  <div className="flex items-center justify-center h-12 w-12 rounded-2xl mb-2">
-                    <category.icon className="h-8 w-8 text-primary transition-colors" />
+      <CarouselContent className="-ml-4">
+        {CATEGORIES.slice(0, 5).map((category, index) => (
+          <CarouselItem key={index} className="pl-4">
+            <Link href={category.href} className="group block">
+              <Card className="overflow-hidden border-none shadow-none">
+                <CardContent className="relative aspect-[16/9] p-0">
+                  <Image
+                    src={category.image.src}
+                    alt={category.name}
+                    fill
+                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    data-ai-hint={category.image.hint}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                  <div className="absolute bottom-0 right-0 p-4">
+                    <h3 className="font-headline text-lg font-bold text-white">
+                      {category.name}
+                    </h3>
                   </div>
-                  <span className="text-xs font-semibold text-foreground leading-tight text-center">
-                    {category.name}
-                  </span>
                 </CardContent>
               </Card>
             </Link>
