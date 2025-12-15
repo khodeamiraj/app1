@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <PageLayout>
       <Header />
-      <main className="flex-1 flex flex-col justify-center gap-8 p-4 sm:p-6">
+      <main className="flex-1 flex flex-col gap-4 p-4 sm:p-6">
         <FeaturedSlider />
         <CategoryGrid />
       </main>

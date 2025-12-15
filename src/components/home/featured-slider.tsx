@@ -31,8 +31,8 @@ export function FeaturedSlider() {
         {CATEGORIES.map((category, index) => (
           <CarouselItem key={index} className="pl-4">
             <Link href={category.href} className="group block">
-              <Card className="overflow-hidden rounded-lg shadow-md border">
-                <CardContent className="relative aspect-[16/9] p-0">
+              <Card className="overflow-hidden rounded-lg shadow-lg border-2 border-primary/20">
+                <CardContent className="relative aspect-[2/1] p-0">
                   <Image
                     src={category.image.src}
                     alt={category.name}
