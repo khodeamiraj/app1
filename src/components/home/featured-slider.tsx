@@ -9,23 +9,32 @@ import {
 } from '@/components/ui/carousel';
 import Autoplay from "embla-carousel-autoplay";
 import { Button } from '../ui/button';
+import { CATEGORIES } from '@/lib/categories';
 
 const slides = [
     {
-        title: 'قطعه مورد نظرت رو پیدا نکردی؟',
-        description: 'از قطعه مورد نظرت عکس بگیر و جستجو کن، ما پیداش میکنیم!',
-        link: '/visual-search',
-        linkText: 'شروع جستجوی بصری',
-        imageUrl: "https://images.unsplash.com/photo-1588569429713-a44a4e8c611b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80",
-        imageHint: "car engine machine"
+        title: 'فروش ویژه قطعات موتور',
+        description: 'تا 30% تخفیف برای قطعات منتخب موتور',
+        link: '/category/engine-parts',
+        linkText: 'مشاهده محصولات',
+        imageUrl: CATEGORIES.find(c => c.id === 'engine-parts')?.image.src ?? "https://images.unsplash.com/photo-1588569429713-a44a4e8c611b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80",
+        imageHint: CATEGORIES.find(c => c.id === 'engine-parts')?.image.hint ?? "car engine machine"
     },
     {
         title: 'فروش ویژه قطعات بدنه',
         description: 'تا 20% تخفیف برای تمامی قطعات بدنه خودروهای داخلی',
         link: '/category/body-parts',
         linkText: 'مشاهده محصولات',
-        imageUrl: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80",
-        imageHint: "yellow sports car"
+        imageUrl: CATEGORIES.find(c => c.id === 'body-parts')?.image.src ?? "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80",
+        imageHint: CATEGORIES.find(c => c.id === 'body-parts')?.image.hint ?? "yellow sports car"
+    },
+    {
+        title: 'بهترین قیمت برای سیستم ترمز',
+        description: 'قطعات سیستم ترمز خود را با اطمینان و بهترین قیمت بخرید',
+        link: '/category/brake-system',
+        linkText: 'مشاهده محصولات',
+        imageUrl: CATEGORIES.find(c => c.id === 'brake-system')?.image.src ?? "https://picsum.photos/seed/brakes/1200/800",
+        imageHint: CATEGORIES.find(c => c.id === 'brake-system')?.image.hint ?? "brake disc"
     }
 ]
 
