@@ -46,13 +46,15 @@ export function Header() {
         </div>
         
         {user ? (
-            <div className="text-center">
+            <div className="flex flex-col items-center justify-center">
                 <p className="text-sm font-semibold">{user.name}</p>
-                <p className="text-xs text-muted-foreground">{user.province}</p>
-                <Link href="/wallet" className="flex items-center justify-center gap-1 text-xs text-primary mt-1">
-                    <Wallet className="h-3 w-3"/>
-                    <span>{walletBalance.toLocaleString('fa-IR')} تومان</span>
-                </Link>
+                <div className="flex items-center gap-4 mt-1">
+                    <p className="text-xs text-muted-foreground">{user.province}</p>
+                    <Link href="/wallet" className="flex items-center justify-center gap-1 text-xs text-primary">
+                        <Wallet className="h-3 w-3"/>
+                        <span>{walletBalance.toLocaleString('fa-IR')} تومان</span>
+                    </Link>
+                </div>
             </div>
         ) : (
             <Link href="/" className="flex items-center gap-2 text-foreground transition-opacity hover:opacity-80">
@@ -60,12 +62,14 @@ export function Header() {
             </Link>
         )}
 
-        <Button asChild variant="ghost" size="icon">
-          <Link href="/menu">
-            <Menu className="h-6 w-6 text-foreground" />
-            <span className="sr-only">منو</span>
-          </Link>
-        </Button>
+        <div className="w-10">
+          <Button asChild variant="ghost" size="icon">
+            <Link href="/menu">
+              <Menu className="h-6 w-6 text-foreground" />
+              <span className="sr-only">منو</span>
+            </Link>
+          </Button>
+        </div>
       </div>
     </header>
   );
