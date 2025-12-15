@@ -28,7 +28,7 @@ export default function RootLayout({
           'min-h-screen bg-background font-body antialiased'
         )}
       >
-        <div className="max-w-sm mx-auto min-h-screen flex flex-col">
+        <div className="max-w-sm mx-auto min-h-dvh flex flex-col">
           {children}
         </div>
         <Toaster />
