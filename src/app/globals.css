@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 210 39% 48%;
+    --background: 215 28% 17%;
     --foreground: 210 40% 98%;
     --card: 215 28% 22%;
     --card-foreground: 210 40% 98%;
@@ -35,7 +35,7 @@
     --chart-8: 190 76% 61%;
   }
   .dark {
-    --background: 210 39% 48%;
+    --background: 215 28% 17%;
     --foreground: 210 40% 98%;
     --card: 215 28% 22%;
     --card-foreground: 210 40% 98%;
