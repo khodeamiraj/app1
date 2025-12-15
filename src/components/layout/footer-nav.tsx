@@ -24,12 +24,11 @@ export function FooterNav() {
               key={item.href}
               href={item.href}
               className={cn(
-                "flex h-full w-full flex-col items-center justify-center gap-1 text-center transition-colors hover:opacity-80",
-                isActive ? "text-primary" : "text-muted-foreground"
+                "flex h-full w-full flex-col items-center justify-center gap-1 text-center transition-colors hover:opacity-80"
               )}
             >
-              <item.icon className={cn("h-6 w-6", isActive ? "text-primary" : "text-primary")} />
-              <span className="text-xs font-medium">{item.label}</span>
+              <item.icon className={cn("h-6 w-6 text-primary")} />
+              <span className={cn("text-xs font-medium", isActive ? "text-primary" : "text-primary")}>{item.label}</span>
             </Link>
           );
         })}
