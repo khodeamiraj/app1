@@ -1,4 +1,4 @@
-import { Cog, Disc3, Layers3, Nut, Paintbrush, Wrench, Cpu } from 'lucide-react';
+import { Cog, Disc3, Layers3, Nut, Paintbrush, Wrench, Cpu, ShoppingBag, Briefcase, PenSquare, CreditCard, Heart, Car, Shield, Gem, Ellipsis, HelpingHand, Smartphone, FileText, Wifi, Home } from 'lucide-react';
 import type { Category } from '@/lib/types';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { EngineIcon } from '@/components/icons/engine-icon';
@@ -6,60 +6,16 @@ import { EngineIcon } from '@/components/icons/engine-icon';
 const imageMap = Object.fromEntries(PlaceHolderImages.map(img => [img.id, { src: img.imageUrl, hint: img.imageHint }]));
 
 export const CATEGORIES: Category[] = [
-  {
-    id: 'valve-guides',
-    name: 'گاید سوپاپ',
-    href: '/category/valve-guides',
-    icon: Cog,
-    image: imageMap['valve-guides'],
-  },
-  {
-    id: 'valve-seats',
-    name: 'سیت سوپاپ',
-    href: '/category/valve-seats',
-    icon: Disc3,
-    image: imageMap['valve-seats'],
-  },
-  {
-    id: 'shims',
-    name: 'شیم',
-    href: '/category/shims',
-    icon: Layers3,
-    image: imageMap['shims'],
-  },
-  {
-    id: 'cylinder-heads',
-    name: 'سرسیلندر',
-    href: '/category/cylinder-heads',
-    icon: Cpu,
-    image: imageMap['cylinder-heads'],
-  },
-  {
-    id: 'complete-engines',
-    name: 'موتور کامل',
-    href: '/category/complete-engines',
-    icon: EngineIcon,
-    image: imageMap['complete-engines'],
-  },
-  {
-    id: 'tools',
-    name: 'ابزارآلات',
-    href: '/category/tools',
-    icon: Wrench,
-    image: imageMap['tools'],
-  },
-  {
-    id: 'consumables',
-    name: 'مواد مصرفی',
-    href: '/category/consumables',
-    icon: Paintbrush,
-    image: imageMap['consumables'],
-  },
-  {
-    id: 'valve-retainers',
-    name: 'نگهدارنده سوپاپ',
-    href: '/category/valve-retainers',
-    icon: Nut,
-    image: imageMap['valve-retainers'],
-  },
+    { id: 'store', name: 'فروشگاه', href: '#', icon: ShoppingBag, image: { src: '', hint: '' } },
+    { id: 'tourism', name: 'خدمات گردشگری', href: '#', icon: Briefcase, image: { src: '', hint: '' } },
+    { id: 'sayadi-check', name: 'چک صیادی', href: '#', icon: PenSquare, image: { src: '', hint: '' } },
+    { id: 'card-balance', name: 'موجودی کارت', href: '#', icon: CreditCard, image: { src: '', hint: '' } },
+    { id: 'charity', name: 'نیکوکاری', href: '#', icon: Heart, image: { src: '', hint: '' } },
+    { id: 'car-services', name: 'خدمات خودرو', href: '#', icon: Car, image: { src: '', hint: '' } },
+    { id: 'investment', name: 'سرمایه گذاری', href: '#', icon: Gem, image: { src: '', hint: '' } },
+    { id: 'insurance', name: 'بیمه', href: '#', icon: Shield, image: { src: '', hint: '' } },
+    { id: 'all-services', name: 'همه خدمات', href: '#', icon: Ellipsis, image: { src: '', hint: '' } },
+    { id: 'mehr-e-sorkh', name: 'مهر سرخ', href: '#', icon: HelpingHand, image: { src: '', hint: '' } },
+    { id: 'mobile-store', name: 'فروشگاه موبایل ایرانسل', href: '#', icon: Smartphone, image: { src: '', hint: '' } },
+    { id: 'citizen-services', name: 'پیشخوان شهروندی', href: '#', icon: FileText, image: { src: '', hint: '' } },
 ];
