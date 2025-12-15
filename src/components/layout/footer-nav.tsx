@@ -19,12 +19,12 @@ export function FooterNav() {
         {navItems.map((item) => {
           const isActive = pathname === item.href;
           return (
-            <Link 
-              key={item.href} 
-              href={item.href} 
+            <Link
+              key={item.href}
+              href={item.href}
               className={cn(
-                "flex flex-col items-center justify-center gap-1 text-muted-foreground hover:text-primary transition-colors text-center w-full h-full",
-                isActive && "text-primary"
+                "flex h-full w-full flex-col items-center justify-center gap-1 text-center text-muted-foreground transition-colors hover:text-primary",
+                { "text-primary": isActive }
               )}
             >
               <item.icon className="h-6 w-6" />
