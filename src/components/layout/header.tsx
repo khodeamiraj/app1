@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { AppLogo } from '../icons/app-logo';
-import { Menu, QrCode, Search } from 'lucide-react';
+import { Menu, QrCode, Search, Cog } from 'lucide-react';
 
 export function Header() {
   return (
@@ -22,7 +21,7 @@ export function Header() {
           </Button>
         </div>
         <Link href="/" className="flex items-center gap-2 text-foreground transition-opacity hover:opacity-80">
-          <AppLogo className="h-8 w-8 text-primary" />
+          <Cog className="h-8 w-8 text-primary" />
         </Link>
         <Button asChild variant="ghost" size="icon">
           <Link href="/menu">
