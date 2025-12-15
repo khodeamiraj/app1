@@ -54,6 +54,8 @@ export default function SignupPage() {
 
   function onSubmit(values: z.infer<typeof formSchema>) {
     localStorage.setItem('user', JSON.stringify(values));
+    // Save a reference to the user by phone for the login page
+    localStorage.setItem(`user_${values.phone}`, JSON.stringify(values));
     router.replace('/');
   }
 
@@ -122,7 +124,7 @@ export default function SignupPage() {
                 </Button>
                 <div className="text-center pt-2">
                   <Button variant="link" asChild>
-                    <Link href="/">قبلاً ثبت نام کرده‌ام</Link>
+                    <Link href="/login">قبلاً ثبت نام کرده‌ام</Link>
                   </Button>
                 </div>
               </form>
