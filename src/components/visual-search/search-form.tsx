@@ -53,7 +53,7 @@ export function SearchForm({
         <CardHeader>
           <CardTitle className="flex items-center gap-2 font-headline">
             <Camera className="h-6 w-6 text-primary" />
-            Visual Part Identifier
+            شناسایی بصری قطعه
           </CardTitle>
         </CardHeader>
         <CardContent>
@@ -84,7 +84,7 @@ export function SearchForm({
               className="flex cursor-pointer flex-col items-center justify-center gap-2 rounded-md border-2 border-dashed p-12 text-center text-muted-foreground transition-colors hover:border-primary hover:bg-accent/20 hover:text-primary"
             >
               <ImageIcon className="h-12 w-12" />
-              <span className="font-semibold">Tap to upload an image</span>
+              <span className="font-semibold">برای بارگذاری تصویر ضربه بزنید</span>
               <span className="text-xs">PNG, JPG, or WEBP</span>
             </label>
           )}
@@ -94,10 +94,10 @@ export function SearchForm({
             {isPending ? (
               <>
                 <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                Identifying...
+                در حال شناسایی...
               </>
             ) : (
-              'Identify Part'
+              'شناسایی قطعه'
             )}
           </Button>
         </CardFooter>

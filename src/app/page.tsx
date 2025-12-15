@@ -13,7 +13,7 @@ export default function Home() {
           <FeaturedSlider />
           <div className="container mx-auto px-4">
              <h2 className="mb-4 font-headline text-xl font-semibold text-foreground">
-              All Categories
+              همه دسته بندی ها
             </h2>
             <CategoryGrid />
           </div>

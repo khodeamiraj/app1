@@ -34,7 +34,7 @@ function VisualSearchContent({ onReset }: { onReset: () => void }) {
     if (state.error) {
       toast({
         variant: 'destructive',
-        title: 'An Error Occurred',
+        title: 'خطایی روی داد',
         description: state.error,
       });
     }
@@ -51,7 +51,7 @@ function VisualSearchContent({ onReset }: { onReset: () => void }) {
             {state.error && !isPending && (
                 <Alert variant="destructive">
                     <AlertCircle className="h-4 w-4" />
-                    <AlertTitle>Error</AlertTitle>
+                    <AlertTitle>خطا</AlertTitle>
                     <AlertDescription>{state.error}</AlertDescription>
                 </Alert>
             )}

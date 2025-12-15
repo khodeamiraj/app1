@@ -21,16 +21,16 @@ export function SearchResults({ result, onReset }: SearchResultsProps) {
         <CardHeader>
           <CardTitle className="flex items-center gap-3 font-headline">
             <CheckCircle className="h-7 w-7 text-green-500" />
-            Identification Result
+            نتیجه شناسایی
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-4">
           <div>
-            <p className="text-sm text-muted-foreground">Identified Part</p>
+            <p className="text-sm text-muted-foreground">قطعه شناسایی شده</p>
             <p className="text-2xl font-bold text-primary">{identification.partName}</p>
           </div>
           <div>
-            <p className="text-sm text-muted-foreground">Confidence</p>
+            <p className="text-sm text-muted-foreground">اطمینان</p>
             <div className="flex items-center gap-2">
                 <Progress value={confidencePercentage} className="w-full" />
                 <span className="font-bold text-foreground">{confidencePercentage}%</span>
@@ -43,7 +43,7 @@ export function SearchResults({ result, onReset }: SearchResultsProps) {
         <CardHeader>
           <CardTitle className="flex items-center gap-3 font-headline">
              {qualityAssessment.toLowerCase().includes("good") || qualityAssessment.toLowerCase().includes("excellent") ? <ThumbsUp className="h-6 w-6 text-blue-500" /> : <ThumbsDown className="h-6 w-6 text-amber-500" />}
-            Quality Assessment
+            ارزیابی کیفیت
           </CardTitle>
         </CardHeader>
         <CardContent>
@@ -55,19 +55,19 @@ export function SearchResults({ result, onReset }: SearchResultsProps) {
         <CardHeader>
           <CardTitle className="flex items-center gap-3 font-headline">
             <HelpCircle className="h-6 w-6 text-accent"/>
-            Suggestions
+            پیشنهادات
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-4">
             <div>
-                <h3 className="font-semibold flex items-center gap-2 mb-2"><List className="h-5 w-5"/>Similar Parts</h3>
+                <h3 className="font-semibold flex items-center gap-2 mb-2"><List className="h-5 w-5"/>قطعات مشابه</h3>
                 <ul className="list-disc list-inside space-y-1 text-muted-foreground">
                     {suggestions.similarParts.map((part, i) => <li key={`similar-${i}`}>{part}</li>)}
                 </ul>
             </div>
             <Separator />
             <div>
-                <h3 className="font-semibold flex items-center gap-2 mb-2"><Wrench className="h-5 w-5"/>Repair Tools</h3>
+                <h3 className="font-semibold flex items-center gap-2 mb-2"><Wrench className="h-5 w-5"/>ابزار تعمیر</h3>
                 <ul className="list-disc list-inside space-y-1 text-muted-foreground">
                     {suggestions.repairTools.map((tool, i) => <li key={`tool-${i}`}>{tool}</li>)}
                 </ul>
@@ -76,7 +76,7 @@ export function SearchResults({ result, onReset }: SearchResultsProps) {
       </Card>
 
       <Button onClick={onReset} className="w-full" variant="outline">
-        Search Another Part
+        جستجوی قطعه دیگر
       </Button>
     </div>
   );
