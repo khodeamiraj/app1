@@ -26,6 +26,7 @@ import { AppLogo } from '@/components/icons/app-logo';
 import { useRouter } from 'next/navigation';
 import { provinces } from '@/lib/provinces';
 import { useEffect } from 'react';
+import Link from 'next/link';
 
 const formSchema = z.object({
   name: z.string().min(2, { message: 'نام باید حداقل ۲ حرف داشته باشد.' }),
@@ -119,6 +120,11 @@ export default function SignupPage() {
                 <Button type="submit" className="w-full !mt-6">
                   ثبت نام و ورود
                 </Button>
+                <div className="text-center pt-2">
+                  <Button variant="link" asChild>
+                    <Link href="/">قبلاً ثبت نام کرده‌ام</Link>
+                  </Button>
+                </div>
               </form>
             </Form>
           </CardContent>
