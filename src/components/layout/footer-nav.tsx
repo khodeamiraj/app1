@@ -1,3 +1,4 @@
+'use client';
 import Link from 'next/link';
 import { Home, Search, Heart, User } from 'lucide-react';
 import { usePathname } from 'next/navigation';
@@ -23,11 +24,11 @@ export function FooterNav() {
               key={item.href}
               href={item.href}
               className={cn(
-                "flex h-full w-full flex-col items-center justify-center gap-1 text-center text-muted-foreground transition-colors hover:text-primary",
-                { "text-primary": isActive }
+                "flex h-full w-full flex-col items-center justify-center gap-1 text-center transition-colors hover:opacity-80",
+                isActive ? "text-primary" : "text-muted-foreground"
               )}
             >
-              <item.icon className="h-6 w-6" />
+              <item.icon className={cn("h-6 w-6", isActive ? "text-primary" : "text-primary")} />
               <span className="text-xs font-medium">{item.label}</span>
             </Link>
           );
