@@ -23,7 +23,7 @@ export function FooterNav() {
               key={item.href} 
               href={item.href} 
               className={cn(
-                "flex flex-col items-center gap-1 text-muted-foreground hover:text-primary transition-colors text-center",
+                "flex flex-col items-center justify-center gap-1 text-muted-foreground hover:text-primary transition-colors text-center w-full h-full",
                 isActive && "text-primary"
               )}
             >
