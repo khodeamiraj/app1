@@ -14,7 +14,7 @@ export function CategoryGrid() {
           <Link
             href={category.href}
             key={category.id}
-            className="group flex flex-col items-center gap-2 text-center"
+            className="group flex flex-col items-center text-center"
           >
             <Card
               className="w-full aspect-square flex items-center justify-center transition-all duration-300 ease-in-out hover:shadow-lg hover:-translate-y-1 rounded-lg"
@@ -27,9 +27,6 @@ export function CategoryGrid() {
                 <category.icon className="h-7 w-7" />
               </CardContent>
             </Card>
-            <span className="text-xs font-medium text-muted-foreground group-hover:text-foreground">
-              {category.name}
-            </span>
           </Link>
         ))}
       </div>
