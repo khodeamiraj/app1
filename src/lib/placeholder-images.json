@@ -43,10 +43,28 @@
       "imageHint": "workshop consumables"
     },
     {
-      "id": "valve-retainers",
+      "id": "accessories",
       "description": "Small, durable valve spring retainers.",
       "imageUrl": "https://images.unsplash.com/photo-1599691599815-99d7a96b7978?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2YWx2ZSUyMHJldGFpbmVyc3xlbnwwfHx8fDE3NjgxNTkwMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "valve retainers"
+    },
+    {
+      "id": "wallet",
+      "description": "A digital wallet interface on a smartphone.",
+      "imageUrl": "https://images.unsplash.com/photo-1669060475985-e72f27a63241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwd2FsbGV0fGVufDB8fHx8MTc2NTc3MzQ1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital wallet"
+    },
+    {
+      "id": "support",
+      "description": "A friendly customer support representative with a headset.",
+      "imageUrl": "https://images.unsplash.com/photo-1521898284481-a5ec348cb555?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjdXN0b21lciUyMHN1cHBvcnR8ZW58MHx8fHwxNzY1NjgxODk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "customer support"
+    },
+    {
+      "id": "about-us",
+      "description": "A modern and bright office space.",
+      "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzY1NzU0MjQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern office"
     }
   ]
 }

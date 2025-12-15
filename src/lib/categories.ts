@@ -1,4 +1,4 @@
-import { Cog, Disc3, Layers3, Nut, Paintbrush, Wrench, Cpu } from 'lucide-react';
+import { Cog, Disc3, Layers3, Nut, Paintbrush, Wrench, Cpu, CreditCard, LifeBuoy, Info } from 'lucide-react';
 import type { Category } from '@/lib/types';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { EngineIcon } from '@/components/icons/engine-icon';
@@ -13,5 +13,8 @@ export const CATEGORIES: Category[] = [
     { id: 'complete-engines', name: 'موتور کامل', href: '/category/complete-engines', icon: EngineIcon, image: imageMap['complete-engines'] },
     { id: 'tools', name: 'ابزارآلات', href: '/category/tools', icon: Wrench, image: imageMap['tools'] },
     { id: 'consumables', name: 'ابزار مصرفی', href: '/category/consumables', icon: Paintbrush, image: imageMap['consumables'] },
-    { id: 'accessories', name: 'لوازم جانبی', href: '/category/accessories', icon: Nut, image: imageMap['valve-retainers'] },
+    { id: 'accessories', name: 'لوازم جانبی', href: '/category/accessories', icon: Nut, image: imageMap['accessories'] },
+    { id: 'wallet', name: 'کیف پول', href: '/wallet', icon: CreditCard, image: imageMap['wallet'] },
+    { id: 'support', name: 'پشتیبانی', href: '/support', icon: LifeBuoy, image: imageMap['support'] },
+    { id: 'about-us', name: 'درباره ما', href: '/about', icon: Info, image: imageMap['about-us'] },
 ];

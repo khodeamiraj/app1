@@ -5,9 +5,9 @@ import { Card, CardContent } from '@/components/ui/card';
 
 export function CategoryGrid() {
   return (
-    <div className="flex-1 flex flex-col justify-around">
-      <div className="grid grid-cols-4 gap-x-6 gap-y-10">
-        {CATEGORIES.slice(0, 8).map((category, index) => (
+    <div className="flex-1 flex flex-col justify-center">
+      <div className="grid grid-cols-4 gap-x-6 gap-y-8">
+        {CATEGORIES.map((category, index) => (
           <Link
             href={category.href}
             key={category.id}
@@ -23,7 +23,7 @@ export function CategoryGrid() {
                 <category.icon
                   className="h-7 w-7"
                   style={{
-                    color: `hsl(var(--chart-${index + 1}))`,
+                    color: `hsl(var(--primary))`,
                   }}
                 />
               </CardContent>
