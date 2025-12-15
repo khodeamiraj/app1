@@ -5,8 +5,8 @@ import { Card, CardContent } from '@/components/ui/card';
 
 export function CategoryGrid() {
   return (
-    <div className="px-4 sm:px-6 flex-1 flex flex-col justify-center">
-      <div className="grid grid-cols-4 gap-6">
+    <div className="flex-1 flex flex-col justify-around">
+      <div className="grid grid-cols-4 gap-x-6 gap-y-10">
         {CATEGORIES.slice(0, 8).map((category, index) => (
           <Link
             href={category.href}
@@ -16,7 +16,7 @@ export function CategoryGrid() {
             <Card
               className="w-full aspect-square flex items-center justify-center transition-all duration-300 ease-in-out hover:shadow-lg hover:-translate-y-1 rounded-lg border-muted/50"
               style={{
-                backgroundColor: 'hsl(0 0% 8%)',
+                backgroundColor: 'hsl(0 0% 0%)',
               }}
             >
               <CardContent className="p-0">
