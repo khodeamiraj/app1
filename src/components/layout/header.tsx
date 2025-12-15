@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Menu, User } from 'lucide-react';
+import { Menu, User, Wallet } from 'lucide-react';
 import { AppLogo } from '../icons/app-logo';
 import { useEffect, useState } from 'react';
 
@@ -13,6 +13,7 @@ type UserData = {
 
 export function Header() {
   const [user, setUser] = useState<UserData | null>(null);
+  const [walletBalance, setWalletBalance] = useState(0);
 
   useEffect(() => {
     const storedUser = localStorage.getItem('user');
@@ -23,11 +24,18 @@ export function Header() {
         console.error('Failed to parse user data from localStorage', e);
       }
     }
+    
+    // Simulate fetching wallet balance
+    const storedBalance = localStorage.getItem('walletBalance');
+    if (storedBalance) {
+      setWalletBalance(JSON.parse(storedBalance));
+    }
+
   }, []);
 
   return (
     <header className="sticky top-0 z-20 bg-background/80 backdrop-blur-sm">
-      <div className="container mx-auto flex h-16 items-center justify-between px-4">
+      <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <div className="w-10">
           <Button asChild variant="ghost" size="icon">
             <Link href="/profile">
@@ -41,6 +49,10 @@ export function Header() {
             <div className="text-center">
                 <p className="text-sm font-semibold">{user.name}</p>
                 <p className="text-xs text-muted-foreground">{user.province}</p>
+                <Link href="/wallet" className="flex items-center justify-center gap-1 text-xs text-primary mt-1">
+                    <Wallet className="h-3 w-3"/>
+                    <span>{walletBalance.toLocaleString('fa-IR')} تومان</span>
+                </Link>
             </div>
         ) : (
             <Link href="/" className="flex items-center gap-2 text-foreground transition-opacity hover:opacity-80">
