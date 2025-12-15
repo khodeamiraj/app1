@@ -3,8 +3,6 @@ import Link from 'next/link';
 import { Home, Heart, User, Search } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
-import { Button } from '../ui/button';
-import { Camera } from 'lucide-react';
 
 const navItems = [
   { href: '/', icon: Home, label: 'خانه' },
@@ -35,14 +33,6 @@ export function FooterNav() {
             </Link>
           );
         })}
-        <div className="absolute -top-8 flex w-full justify-center">
-            <Button asChild size="icon" className="h-16 w-16 rounded-full border-4 border-background shadow-lg">
-                <Link href="/visual-search">
-                    <Camera className="h-8 w-8"/>
-                    <span className="sr-only">جستجوی بصری</span>
-                </Link>
-            </Button>
-        </div>
       </div>
     </footer>
   );
