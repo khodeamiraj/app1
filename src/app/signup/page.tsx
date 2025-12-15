@@ -56,6 +56,8 @@ export default function SignupPage() {
     localStorage.setItem('user', JSON.stringify(values));
     // Save a reference to the user by phone for the login page
     localStorage.setItem(`user_${values.phone}`, JSON.stringify(values));
+    // Here you would typically send an OTP code
+    alert(`کد تایید برای شما ارسال شد. (شبیه‌سازی)`);
     router.replace('/');
   }
 
