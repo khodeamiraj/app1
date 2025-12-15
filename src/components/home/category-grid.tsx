@@ -5,8 +5,8 @@ import { Card, CardContent } from '@/components/ui/card';
 
 export function CategoryGrid() {
   return (
-    <div className="px-4 sm:px-6">
-      <div className="grid grid-cols-4 gap-3">
+    <div className="px-4 sm:px-6 flex-1 flex flex-col justify-center">
+      <div className="grid grid-cols-4 gap-6">
         {CATEGORIES.slice(0, 8).map((category, index) => (
           <Link
             href={category.href}
